@@ -1,3 +1,7 @@
 Version 1
 Login feature v1
+<<<<<<< HEAD
 Conflicting line from main
+=======
+Payment feature from feature-payment
+>>>>>>> feature-payment
